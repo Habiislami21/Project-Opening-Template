@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="id">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>[Judul Website Anda]</title>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;700;900&family=Share+Tech+Mono&family=Rajdhani:wght@300;400;600;700&display=swap"
+    rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+  <div class="cursor" id="cursor"></div>
+  <div class="grid-bg"></div>
+  <div class="scanlines"></div>
+  <div class="corner c-tl"></div>
+  <div class="corner c-tr"></div>
+  <div class="corner c-bl"></div>
+  <div class="corner c-br"></div>
+  <div id="flash"></div>
+  <div id="sw1"></div>
+  <div id="sw2"></div>
+  <canvas id="matrix"></canvas>
+
+  <!-- SCREEN 1 -->
+  <div class="screen active" id="s-intro">
+    <!-- GANTI LOGO 1 DI SINI -->
+    <img src="https://via.placeholder.com/130/0ab4d8/ffffff?text=LOGO+1" class="intro-logo" alt="Logo 1"
+      onerror="this.style.cssText='width:130px;height:130px;border:2px solid #0ab4d8;display:block;margin-bottom:22px;background:transparent;'">
+    
+    <!-- GANTI TEKS INTRO DI SINI -->
+    <div class="intro-sub">[TEKS SUBTITLE 1]</div>
+    <div class="intro-title">[JUDUL UTAMA<br>BARIS 2]</div>
+    <div class="btn-wrap">
+      <button class="hold-btn" id="holdBtn">
+        <div class="hold-btn-fill" id="btnFill"></div>
+        <span>▶ START OPENING</span>
+      </button>
+      <div class="hold-hint">[ TAHAN 3 DETIK UNTUK MEMULAI ]</div>
+    </div>
+  </div>
+
+  <!-- SCREEN 2 -->
+  <div class="screen" id="s-anim">
+    <div class="scan-ring" id="ring1" style="width:180px;height:180px;"></div>
+    <div class="scan-ring" id="ring2"
+      style="width:340px;height:340px;border-color:var(--pink);box-shadow:0 0 20px var(--pink),inset 0 0 20px rgba(255,45,120,0.1);">
+    </div>
+    <div class="scan-ring" id="ring3" style="width:530px;height:530px;"></div>
+    <div class="scan-sweep" id="sweep"></div>
+    <div class="decrypt-text" id="dText"></div>
+  </div>
+
+  <!-- SCREEN 3 -->
+  <div class="screen" id="s-himaster">
+    <div class="hm-bg-lines" id="bgLines"></div>
+    <!-- GANTI TEKS IMPACT DI SINI (Kata yang muncul menghentak) -->
+    <div class="himaster-word" id="hmWord">
+      <span class="word-fill">[KATA IMPACT]</span>
+    </div>
+  </div>
+
+  <!-- SCREEN 4 -->
+  <div class="screen" id="s-weare">
+    <!-- GANTI 3 BARIS TEKS DI SINI -->
+    <div class="wl1" id="wl1">[TEKS ATAS]</div>
+    <div class="wl2" id="wl2">[TEKS TENGAH]</div>
+    <div class="wl3" id="wl3">[TEKS BAWAH]</div>
+  </div>
+
+  <!-- SCREEN 5 -->
+  <div class="screen" id="s-welcome">
+    <!-- GANTI LOGO 2 DI SINI -->
+    <img src="https://via.placeholder.com/100/ff2d78/ffffff?text=LOGO+2"
+      class="w-logo" alt="Logo 2" onerror="this.style.display='none'">
+    
+    <!-- GANTI TEKS SAMBUTAN DI SINI -->
+    <div class="w-tag">// [Teks Tagline Kecil] //</div>
+    <div class="w-title">[JUDUL SAMBUTAN]</div>
+    <div class="w-divider"></div>
+    <div class="w-msg">
+      Selamat datang, <strong>[Nama Audiens Anda]</strong>!<br>
+      [Paragraf pesan Anda baris pertama...]<br>
+      [Paragraf pesan Anda baris kedua...]<br><br>
+      Selamat menikmati <strong>[Nama Acara Anda]</strong>.
+    </div>
+  </div>
+
+  <!-- SCREEN 6 -->
+  <div class="screen" id="s-final">
+    <div class="final-burst" id="finalBurst"></div>
+    <div class="final-streaks" id="finalStreaks"></div>
+    <div class="final-content" id="finalContent">
+      <!-- GANTI LOGO 3 DI SINI -->
+      <img src="https://via.placeholder.com/130/0ab4d8/ffffff?text=LOGO+3"
+        class="intro-logo" alt="Logo 3"
+        onerror="this.style.cssText='width:130px;height:130px;border:2px solid #0ab4d8;display:block;margin-bottom:22px;background:transparent;'">
+      
+      <!-- GANTI TEKS FINAL DI SINI -->
+      <div class="final-title">[JUDUL PENUTUP FINAL]</div>
+      <div class="final-sub">// [Keterangan Penyelenggara] //</div>
+      <div class="final-sub">// [Keterangan Tambahan / Departemen] //</div>
+      <div class="live-badge">
+        <div class="live-dot"></div>
+        <span class="live-text">EVENT IS NOW LIVE</span>
+        <div class="live-dot"></div>
+      </div>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+
+</html>
